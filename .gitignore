@@ -15,3 +15,4 @@ models_refined/
 agent_manifest.jsonl
 .env
 .venv/
+study/paper2_analysis/out/
